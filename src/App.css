@@ -1,0 +1,745 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&display=swap');
+
+
+
+* {
+  margin: 0 ;
+  padding: 0;
+}
+
+.header .nav-item a{
+
+  list-style: none;
+  text-decoration: none;
+}
+
+.col1 img{width: 50px; height: 50px; object-fit: contain; border: 1px solid rgba(0,0,0,0.3); padding: 6px; border-radius: 7px;}
+.single-line{white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; max-width: 150px !important;}
+.oldprice{text-decoration: line-through !important;}
+.newprice{  color: #b30e27 !important;  font-weight: bold !important;}
+.btnview{font-size: 28px !important;color: #119411db;cursor: pointer;}
+.btnedit{font-size: 28px !important;color: #16169cba;cursor: pointer;}
+.btndelete{font-size: 28px !important;color: red;cursor: pointer;}
+ .createbtn{  width: 100% !important;
+    height: 45px !important;
+    background: #00ACEE !important;
+    color: #fff !important;
+    border-radius: 10px !important;
+    font-size: 11px !important;
+    font-weight: bold !important;
+    padding: 22px !important; }
+    .createbtn span{font-size: 15px !important; text-transform: capitalize; font-weight: bold;}
+.createbtn svg{font-size: 25px !important;}    
+.searchbar input{width: 100% !important; height: 100% !important; padding: 10px !important; border-radius: 10px !important;}
+.boxcontainer{  display: flex; align-items: center; }
+ .css-1pysi21-MuiFormLabel-root-MuiInputLabel-root { line-height: 2.0em; }
+ .boxcontainer .myselectbox .css-1yk1gt9-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root {
+  line-height: 35px; padding-left: 12px !important; }
+ .boxcontainer .myselectbox .css-1jy569b-MuiFormLabel-root-MuiInputLabel-root { position: absolute; left: -13px;
+    top: -25px;font-size: 25px;}
+ .css-kk1bwy-MuiButtonBase-root-MuiMenuItem-root { padding-left: 8px !important; padding-top: 4px !important; }
+
+ .boxcontainer .myselectbox .css-1yk1gt9-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root.Mui-focused 
+ .MuiOutlinedInput-notchedOutline {border-color: #1976d2; border-width: 2px;}
+.boxcontainer .myselectbox .css-14lo706 {display: none !important;}
+.productview .imageblock{height: 500px !important;}
+.productview .imageblock .imagewrapper{width: 100%; height: 100%; border: 1px solid blue;}
+.productview .imageblock .imagewrapper img{width: 100%; height: 100%;}
+.deleteallbtn{  width: 100% !important;  height: 45px !important;  background:#770606 !important;  color: #fff !important;
+    border-radius: 10px !important; font-size: 11px !important;
+    font-weight: bold !important; }
+    .deleteallbtn span{font-size: 15px !important; text-transform: capitalize; font-weight: bold;}
+.deleteallbtn svg{font-size: 25px !important;}
+.btnviewdark{font-size: 28px !important;color: #119411db;cursor: pointer;}
+.btneditdark{font-size: 28px !important;color: #16169cba;cursor: pointer;}
+.btndeletedark{font-size: 28px !important;color: red;cursor: pointer;}
+    .actionbtns{background: #fff !important;
+    border: 1px solid rgba(1, 1, 1, 0.9); border-radius: 5px;}
+.tablesection{width: 100%; height: 321px; overflow-y: auto;}  
+.tablesectionclients{width: 100%; height: 500px; overflow-y: auto;}   
+.tablesection .table thead th {position: sticky}
+.myinputgroup{gap: 10px !important}
+.myinputgroup label{font-weight: bold; opacity: 0.8;}
+.myinputgroup input{height: 50px !important; padding: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    outline: none;
+    border-radius: 7px;}
+.myinputgroup input:read-only{background-color: #E9ECEF;}    
+/* .btntd{background-color: #212529 !important; display: flex; gap: 5px; } */
+/* .table td{vertical-align: middle !important}
+.btntd{width: 150px !important; height: 150px !important; display: flex; align-items: center; justify-content: center;}
+.btntd .btnwrapper{display: flex; gap: 7px !important;}
+.btntd button{background-color: #fff !important; width: 34px !important; min-width: 5px !important; 
+height: 34px !important; min-height: 5px !important;}
+.btntd svg{font-size: 25px !important;} */
+.table td{vertical-align: middle;}
+.table th{text-align: center; vertical-align: middle;}
+.btnwrapper{display: flex; gap: 10px}
+.btnwrapper button{border: 1px solid rgba(0, 0, 0, 0.2) !important;}
+/* .table thead{background-color: #1976d2 !important; color: #fff !important} */
+.clientdetailcontainer{position: relative; z-index: 0;}
+.popupcontainer{width: 100%; height: 100vh; background-color: rgba(0, 0, 0, 0.7); 
+ position: absolute; z-index: 1;}
+.popupbox{width: 349px;
+    height: 212px;
+    background-color: #fff !important;
+    border-radius: 7px;
+    position: absolute;
+    left: 40%;
+    top: 10%;
+   }
+.sorting svg{font-size: 25px !important; cursor: pointer;}  
+
+.dropdowncontainer{display: flex; flex-direction: column; position: relative;}
+.dropdowncontainer label{font-weight: bold;opacity: 0.9;}
+.customselect{width: 100%;} 
+.customselect .mainselect .dropdownsvg{position: absolute;
+    right: 15px;
+    top: 50%;
+    }
+.customselect .mainselect input{width: 100% !important; height: 49px; margin-top: 2px; border-radius: 7px; outline: none;
+    border: 1px solid rgba(0, 0, 0, 0.3); padding: 10px; cursor: pointer; caret-color: transparent; }
+.customselect .mydropdown{display: none;}
+.customselect .mydropdown.active{position: absolute;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    width: 94%;
+    border: 1px solid rgba(0, 0, 0, 0.5);
+    padding: 9px;
+    box-shadow: 3px 6px 15px 4px rgba(0, 0, 0, 0.5);
+    z-index: 1;}
+.customselect .mydropdown{text-decoration: none;}
+.customselect .mydropdown li{list-style: none !important;}
+.modelopen{display: none;}
+.modelopen.active{width: 100%; height: 100vh; background-color: rgba(0, 0, 0, 0.3); position: absolute;display: flex;}
+.form-select{height: 100%;}
+.blackscreen{
+
+ width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.7);
+    position: fixed;
+    z-index: 6;
+    display: none;
+}
+
+.blackscreen.active{
+
+  display: flex;
+}
+
+.blackscreen2{
+
+ width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.7);
+    position: fixed;
+    z-index: 10;
+    display: none;
+}
+
+.blackscreen2.active2{
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000 !important;
+}
+
+.newmainmanue{
+
+    position: relative;
+}
+
+.newmainmanue button{
+
+    background-color: rgba(11, 110, 11, 0.774);
+    color: #fff;
+    text-transform: capitalize;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.logoutbutton{
+
+    background-color: rgba(237, 243, 237, 0.774) !important;
+    color: #fff !important;
+    text-transform: capitalize !important;
+    border: 1px solid rgba(0, 0, 0, 0.2) !important;
+
+}
+
+.reglist{
+
+   width: 300px;
+    height: 300px;
+    overflow: hidden;
+    overflow-y: scroll;
+    opacity: 0;
+    visibility: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    position: absolute;
+    top: 88px;
+    border-radius: 10px;
+}
+
+.reglist.active{
+
+    opacity: 1;
+    visibility: visible;
+}
+
+.reglist2{
+
+   width: 300px;
+    height: 300px;
+    overflow: hidden;
+    overflow-y: scroll;
+    opacity: 0;
+    visibility: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    position: absolute;
+        top: 129px;
+    border-radius: 10px;
+    background: #fff;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.reglist2.active{
+
+    opacity: 1;
+    visibility: visible;
+}
+
+.reglist3{
+
+   width: 300px;
+    height: 300px;
+    overflow: hidden;
+    overflow-y: scroll;
+    opacity: 0;
+    visibility: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    position: absolute;
+    top: 75px;
+    border-radius: 10px;
+    background: #fff;
+    display: flex;
+    justify-content: flex-start;
+    z-index: 2;
+}
+
+.reglist3.active{
+
+    opacity: 1;
+    visibility: visible;
+}
+
+.reglist3 button{
+
+  background-color: #1e1146e6;
+    width: 100%;
+    color: #fff;
+    display: flex;
+    justify-content: flex-start;
+    padding: 8px;
+    margin-bottom: 2px;
+}
+
+.reglist4{
+
+   width: 300px;
+    height: 300px;
+    overflow: hidden;
+    overflow-y: scroll;
+    opacity: 0;
+    visibility: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    position: absolute;
+    top: 129px;
+    border-radius: 10px;
+    background: #fff;
+    display: flex;
+    justify-content: flex-start;
+    z-index: 2;
+}
+
+.reglist4.active{
+
+    opacity: 1;
+    visibility: visible;
+}
+
+.reglist4 button{
+
+  background-color: #1e1146e6;
+    width: 100%;
+    color: #fff;
+    display: flex;
+    justify-content: flex-start;
+    padding: 8px;
+    margin-bottom: 2px;
+}
+
+
+
+
+.reglist2 button{
+
+  background-color: #1e1146e6;
+    width: 100%;
+    color: #fff;
+    display: flex;
+    justify-content: flex-start;
+    padding: 8px;
+    margin-bottom: 2px;
+}
+
+
+.reglist button{
+
+  background-color: #1e1146e6;
+    width: 100%;
+    color: #fff;
+    display: flex;
+    justify-content: flex-start;
+    padding: 8px;
+    margin-bottom: 2px;
+}
+
+.form-select {
+    border: 1px solid rgba(0, 0, 0, 0.3) !important;
+    height: 39px !important;
+}
+
+.form-control{
+
+     border: 1px solid rgba(0, 0, 0, 0.3) !important;
+    height: 39px !important;
+
+}
+
+
+.newmainmanue .submanue{
+
+    position: absolute;
+    width: 200px;
+    height: auto;
+    background: #fff;
+    left: -11%;
+    top: 143%;
+    opacity: 0; 
+    visibility: hidden;
+    transition: all 0.5s ease-in-out;
+    z-index: 2;
+}
+
+.newmainmanue .submanue li{
+   display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.newmainmanue .submanue.active{
+
+    opacity: 1;
+    visibility: visible;
+}
+
+.reportmainpage{
+
+    width: 100%;
+    height: 700px;
+    background-color: #E9ECEF;
+}
+
+.reportmainpage .accoutscopy{
+
+    width: 33%;
+    height: 104%;
+    padding: 10px;
+}
+
+.reportmainpage .accoutscopy .heading h6{
+
+    font-size: 12px !important;
+    margin: 0px !important;
+    padding: 0px !important;
+    
+}
+
+.reportmainpage .accoutscopy .bigbox{
+
+    width: 100%;
+    height: 90%;
+    border: 1px solid green;
+}
+
+.reportmainpage .accoutscopy .bigbox .box1{
+
+    width: 100%;
+    height: 40px;
+    border-bottom: 1px solid black;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.reportmainpage .accoutscopy .bigbox .box1 h6{
+
+    font-size: 11px !important;
+    font-weight: 700;
+}
+
+.reportmainpage .accoutscopy .bigbox .box1 span{
+
+    font-weight:400
+}
+
+.reportmainpage .accoutscopy .bigbox .box2{
+
+    width: 100%;
+    height: 60px;
+    border-bottom: 1px solid black;
+   padding-left: 10px;
+    padding-right: 10px;
+}
+
+.reportmainpage .accoutscopy .bigbox .box2 h6{
+
+    font-size: 11px !important;
+    font-weight: 700;
+    margin-bottom: 0px !important;
+    margin-top: 0px !important;
+}
+
+.reportmainpage .accoutscopy .bigbox .box2 p{
+
+    font-weight:400;
+    font-size: 11px;
+    margin-bottom: 0px;
+}
+
+.reportmainpage .accoutscopy .bigbox .box3{
+
+    width: 100%;
+    height: 55px;
+    border-bottom: 1px solid black;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.reportmainpage .accoutscopy .bigbox .box3 h6{
+
+    font-size: 11px !important;
+    font-weight: 700;
+    margin-bottom: 0px !important;
+}
+
+.reportmainpage .accoutscopy .bigbox .box3 span{
+
+    font-weight:400;
+    font-size: 13px;
+}
+
+.reportmainpage .accoutscopy .bigbox .box4{
+
+    width: 100%;
+    height: 2px;
+    border-bottom: 1px solid black;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reportmainpage .accoutscopy .bigbox .box4 h6{
+
+    font-size: 9px !important;
+    font-weight: 700;
+    margin-bottom: 0px !important;
+    margin-top: 0px !important;
+}
+
+.reportmainpage .accoutscopy .bigbox .box5{
+
+    width: 100%;
+    height: 132px;
+    border-bottom: 1px solid black;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.reportmainpage .accoutscopy .bigbox .box5 h6{
+
+    font-size: 11px !important;
+    font-weight: 700;
+    margin-bottom: 0px !important;
+}
+
+.reportmainpage .accoutscopy .bigbox .box5 span{
+
+    font-weight:400;
+    font-size: 13px;
+}
+
+.reportmainpage .accoutscopy .bigbox .box6{
+
+    width: 100%;
+    height: 2px;
+    border-bottom: 1px solid black;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reportmainpage .accoutscopy .bigbox .box6 h6{
+
+    font-size: 9px !important;
+    font-weight: 700;
+    margin-bottom: 0px !important;
+    margin-top: 0px !important;
+}
+
+.reportmainpage .accoutscopy .bigbox .box7{
+
+    width: 100%;
+    height: 60px;
+    border-bottom: 1px solid black;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.reportmainpage .accoutscopy .bigbox .box7 p{
+
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.reportmainpage .accoutscopy .bigbox .box8{
+
+    width: 100%;    
+   padding-left: 10px;
+    padding-right: 10px;
+}
+
+.reportmainpage .accoutscopy .bigbox .box8 p{
+
+    font-size: 9px;
+    font-weight: 400;
+}
+
+.font2{
+
+    font-weight: bold;
+    
+}
+
+.font2mleft{
+
+    font-weight: bold;
+    margin-right: 120px;
+}
+.tablecontainer{
+
+    margin-top: 50px !important;
+}
+.tablecontainer table .td2{
+
+    width: 200px !important;
+}
+
+.tablecontainer table{
+
+    line-height: 10px;
+   
+}
+
+.impbox{
+
+    width: 200px;
+    height: 100px;
+    border: 1px solid black;
+}
+
+.note{
+
+    margin-top: 200px;
+}
+
+.bookingform{
+
+    margin-top: 100px !important;
+}
+
+.bookingform span{
+
+    font-size: 10px !important;
+}
+
+.bookingform .box1{
+
+    width: 100%;
+    height: 140px;
+    border: 1px solid black;
+}
+
+.bookingform .box1 .boxa{
+
+    width: 300px;
+    height: 40px;
+}
+
+.bookingform .box1 .boxb{
+
+    width: 300px;
+    height: 40px;
+}
+
+.bookingform .box1 .boxc{
+
+    width: 300px;
+    height: 40px;
+}
+
+.bookingform .box1 .boxd{
+
+    width: 300px;
+    height: 40px;
+}
+
+.bookingform .line1a{
+
+    width: 50%;
+    height: 20px;
+    border-bottom: 0px solid black;
+}
+
+.bookingform .line1{
+
+    width: 100%;
+    height: 20px;
+    border-bottom: 1px solid black;
+}
+
+.bookingform .line1b{
+
+    width: 100%;
+    height: 50px;
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.bookingform .pline1{
+
+    width: 200px;
+    height: 2px;
+    border-bottom: 1px solid black;
+}
+
+.bookingform .plineh{
+
+    width: 200px;
+    height: 2px;
+    border-bottom: 0px solid black;
+}
+
+.bookingform .pline1last{
+
+    width: 200px;
+    height: 40px;
+    border: 1px solid black;
+}
+
+.bookingform .pline1lasta{
+
+    width: 200px;
+    height: 40px;
+    border: 0px solid black;
+}
+
+.signature{
+
+    margin-top: 100px;
+}
+
+.affidavitforma4{
+
+    margin-top: 100px;
+}
+
+.affidavitform{
+
+    margin-top: 500px;
+}
+
+.affidavitformseller{
+
+    margin-top: 300px;
+}
+
+.affidavitform h3{
+
+    font-family: 'Times New Roman', Times, serif !important;
+    font-weight: 700;
+}
+
+.affidavitform p{
+
+    font-family: 'Times New Roman', Times, serif !important;
+}
+
+.affidavitformback{
+
+    margin-top: 400px;
+}
+
+.affibox{
+
+    width: 100%;
+    height: 200px;
+    display: flex;
+
+}
+
+.affibox .box1{
+
+    width: 50%;
+    height: 100%;
+    border: 1px solid black;
+}
+
+.affibox .box2{
+
+    width: 50%;
+    height: 100%;
+    border: 1px solid black;
+}
+/* //////////////////////////////////////////////////////////////////////////////////////// */
+
+@media print{
+
+    .no-print{
+
+        display: none !important;
+    }
+
+     .reportmainpage {
+    page-break-after: always;
+    break-after: page;
+  }
+
+  button {
+    display: none !important;
+  }
+
+  body {
+    margin: 0;
+  }
+}
